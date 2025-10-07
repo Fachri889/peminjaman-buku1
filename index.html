@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peminjaman Buku</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container-main">
+        
+        <div class="top-nav">
+            <a href="informasi_buku.html" class="btn-info">INFO BUKU</a>
+            
+            <a href="login.html" class="btn-login">LOGIN</a>
+            <a href="register.html" class="btn-register">DAFTAR</a>
+        </div>
+
+        <h1 class="header-main">FORM Peminjaman Buku</h1>
+
+        <div class="loan-form-container">
+            <form id="pinjam-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" required>
+                <label for="mapei">Judul Buku:</label>
+                <input type="text" id="mapei" required>
+                <label for="tanggal-pinjam">Tanggal Pinjam:</label>
+                <input type="date" id="tanggal-pinjam" required>
+                <label for="tanggal-kembali">Tanggal Kembali:</label>
+                <input type="date" id="tanggal-kembali" required>
+                
+                <button type="submit">PINJAM</button>
+            </form>
+        </div>
+
+        <h1 class="header-main">Data Peminjaman</h1>
+        <div class="data-table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nama</th>
+                        <th>Judul</th>
+                        <th>Tanggal Pinjaman</th>
+                        <th>Tanggal Kembali</th>
+                    </tr>
+                </thead>
+                <tbody id="data-pinjaman-body">
+                    <tr><td>acong</td><td>dilan 1990</td><td>2025-01-01</td><td>2025-01-08</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>
+

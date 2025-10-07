@@ -1,0 +1,146 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+/* Container untuk halaman Login/Register */
+.container {
+    max-width: 450px;
+    width: 100%;
+    background-color: #fff;
+    padding: 30px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* Container untuk halaman Pinjam (lebih lebar) & Informasi Buku */
+.container-main {
+    max-width: 900px;
+    width: 100%;
+    background-color: #fff;
+    padding: 30px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    position: relative;
+}
+
+.header-main {
+    text-align: center;
+    border-bottom: 2px solid #333;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+}
+
+/* Tombol Navigasi Pojok Kanan Atas */
+.top-nav {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    z-index: 10;
+    display: flex; /* Tambahkan ini untuk menata tautan */
+    gap: 10px; /* Jarak antar tautan */
+}
+
+.top-nav a {
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    font-weight: bold;
+    color: white;
+    white-space: nowrap; /* Mencegah teks pecah baris */
+}
+
+/* Warna tombol */
+.btn-info {
+    background-color: #ffc107; /* Kuning untuk Info */
+    color: #333;
+}
+.btn-login {
+    background-color: #007bff; /* Biru untuk Login */
+}
+
+.btn-register {
+    background-color: #5cb85c; /* Hijau untuk Daftar */
+}
+
+
+/* Styling Formulir Pinjam */
+.loan-form-container {
+    border: 1px solid #ccc;
+    padding: 20px;
+    margin-bottom: 40px;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+.loan-form-container label, .form-group label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    text-align: left;
+}
+
+.loan-form-container input, .form-group input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.loan-form-container button, .auth-button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: #5cb85c;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+/* Styling Tabel */
+.data-table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th, table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+table th {
+    background-color: #f2f2f2;
+}
+
+/* Styling Login/Register Form */
+.form-link {
+    display: block;
+    margin-top: 20px;
+    color: #337ab7;
+    text-decoration: none;
+}
+.date-inputs {
+    display: flex;
+    gap: 10px;
+}
+
+.date-inputs input {
+    flex: 1;
+}
